@@ -1,0 +1,194 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML5 with Hanbit</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no">
+    <!-- 초기화 -->
+    <style>
+       *{
+        margin: 0;
+        padding: 0;
+        font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+       }
+       a {text-decoration: none;}
+       img{border: 0;}
+       li{list-style: none;}
+       body {background-color: #e8f4ff;}
+
+    </style>
+    <!-- 공통 -->
+    <style>
+        .container{
+            margin-left: auto;
+            margin-right: auto;
+            padding-left: 10px;
+            padding-right: 10px;
+
+        }
+
+    </style>
+    <!-- 헤더 -->
+    <style>
+        #main header  {
+            padding: 10px 5px;
+        }
+
+        #main header h1 {
+            font-size: 20px;
+            font-weight: normal;
+            line-height: 27px;
+            color: rgb(2, 2, 2);
+        }
+
+        #main header ul {
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        #main header li {
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+
+        #main header li a {
+            color: #555;
+        }
+
+        #main header li :active a {
+            font-weight: 500;
+        }
+
+        #main header label {
+            text-align: center;
+            float: right;
+            width: 40px;
+            height: 27px;
+            line-height: 27px;
+            color: #222;
+            border: 1px solid #222;
+            border-radius: 5px;
+
+        }
+
+        #checkbox {
+            display: none;
+        }
+
+        #checkbox + nav {
+            display: block;
+        }
+
+        #checkbox:checked + nav {
+            display: none;
+        }
+    </style>
+    <!-- 본문과 푸터 -->
+    <style>
+
+        #main-content {
+            background: pink; 
+            padding: 40px 15px 30px;
+        }
+
+        #main-content h1 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: white;
+            font-weight: 500;
+        }
+
+        #main-content p {
+            color: black;
+            text-align: center;
+            color: white; 
+
+        }
+
+        #sub-content {
+        padding-top: 30px;
+    
+       }
+
+       #sub-content h1 {
+       text-align: center;
+       color: black;
+}
+
+       #sub-content h2 {
+       text-align: center;
+       color: black;
+       font-size: 17px;
+}
+       #sub-content p {
+       color:black;
+       text-align: center;
+}
+
+       #sub-content img {
+       width: 200px;
+       display: block;
+       margin: 10px auto;
+}
+#main-footer {
+padding-top: 40px;
+}
+footer {
+background: #323232;
+color: white;
+font-size: 12px;
+text-align: center;
+line-height: 40px;
+}
+</style>
+
+
+    </style>
+</head>
+<body>
+    <div id="main-header">
+        <header class="container">
+            <div>
+                <label for="checkbox">▼</label>
+                <h1>Yoonseo</h1>
+            </div>
+            <input id="checkbox" checked="checked" type="checkbox">
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li class="active"><a href="1.html">Profile</a></li>
+                    <li><a href="2.html">Hobby</a></li>
+                    <li><a href="3.html">School</a></li>
+                    <li><a href="4.html">Goal</a></li>
+                    <li><a href="5.html">Dream</a></li>
+                </ul>
+            </nav>
+        </header>
+    </div>
+    <div id="main-content">
+        <article class="container">
+            <h1>Profile</h1>
+            <p>자유전공학부에 재학 중인 임윤서의 기본 정보와 성향을 소개하는 페이지입니다</p>
+        </article>
+    </div>
+    <div id="sub-content">
+        <article class="container">
+            <h1>기본 정보</h1>
+            <h2>자유전공학부 재학생</h2>
+            <img src="시험.jpg">
+            <p>현재 자유전공학부에 재학 중이며, 다양한 전공을 탐색한 뒤
+            공공빅데이터학부 진학을 목표로 하고 있습니다</p>
+            <br>
+            <h1>성향과 관심분야</h1>
+            <h2>MBTI: INTP</h2>
+            <img src="intp.png">
+            <p>논리적으로 생각하고 혼자 깊이 탐구하는 것을 좋아하는 성향이며,
+            데이터 분석과 문제 해결 중심의 학문에 관심이 많습니다</p>
+        </article>
+    </div>
+    <div id="main-footer">
+        <footer class="container">
+            <div>@2025 Yoonseo Lim. All rights reserved.</div>
+        </footer>
+    </div>
+</body>
+</html>

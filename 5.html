@@ -1,0 +1,196 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML5 with Hanbit</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no">
+    <!-- 초기화 -->
+    <style>
+       *{
+        margin: 0;
+        padding: 0;
+        font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+       }
+       a {text-decoration: none;}
+       img{border: 0;}
+       li{list-style: none;}
+
+       body {background-color: #f3e8ff;}
+
+    </style>
+    <!-- 공통 -->
+    <style>
+        .container{
+            margin-left: auto;
+            margin-right: auto;
+            padding-left: 10px;
+            padding-right: 10px;
+
+        }
+
+    </style>
+    <!-- 헤더 -->
+    <style>
+        #main header  {
+            padding: 10px 5px;
+        }
+
+        #main header h1 {
+            font-size: 20px;
+            font-weight: normal;
+            line-height: 27px;
+            color: black;
+        }
+
+        #main header ul {
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        #main header li {
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+
+        #main header li a {
+            color: black;
+        }
+
+        #main header li :active a {
+            font-weight: 500;
+        }
+
+        #main header label {
+            text-align: center;
+            float: right;
+            width: 40px;
+            height: 27px;
+            line-height: 27px;
+            color: black;
+            border: 1px solid black;
+            border-radius: 5px;
+
+        }
+
+        #checkbox {
+            display: none;
+        }
+
+        #checkbox + nav {
+            display: block;
+        }
+
+        #checkbox:checked + nav {
+            display: none;
+        }
+    </style>
+    <!-- 본문과 푸터 -->
+    <style>
+
+        #main-content {
+            background: pink; 
+            padding: 40px 15px 30px;
+        }
+
+        #main-content h1 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: white;
+            font-weight: 500;
+        }
+
+        #main-content p {
+            color: black;
+            text-align: center;
+            color: white; 
+
+        }
+
+        #sub-content {
+        padding-top: 30px;
+    
+       }
+
+       #sub-content h1 {
+       text-align: center;
+       color: black;
+}
+
+       #sub-content h2 {
+       text-align: center;
+       color: black;
+       font-size: 17px;
+}
+       #sub-content p {
+       color: black;
+       text-align: center;
+}
+
+       #sub-content img {
+       width: 200px;
+       display: block;
+       margin: 10px auto;
+}
+#main-footer {
+padding-top: 40px;
+}
+footer {
+background: black;
+color: white;
+font-size: 12px;
+text-align: center;
+line-height: 40px;
+}
+</style>
+
+
+    </style>
+</head>
+<body>
+    <div id="main-header">
+        <header class="container">
+            <div>
+                <label for="checkbox">▼</label>
+                <h1>Yoonseo</h1>
+            </div>
+            <input id="checkbox" checked="checked" type="checkbox">
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="1.html">Profile</a></li>
+                    <li><a href="2.html">Hobby</a></li>
+                    <li><a href="3.html">School</a></li>
+                    <li><a href="4.html">Goal</a></li>
+                    <li class="active"><a href="5.html">Dream</a></li>
+                </ul>
+            </nav>
+        </header>
+    </div>
+    <div id="main-content">
+        <article class="container">
+            <h1>Dream</h1>
+            <p>앞으로 이루고 싶은 꿈과 장기적인 목표를 소개하는 페이지입니다</p>
+        </article>
+    </div>
+    <div id="sub-content">
+        <article class="container">
+            <h1>데이터로 사회에 기여하는 전문가</h1>
+            <h2>공공빅데이터 분야 진출</h2>
+            <img src="회의.png">
+            <p>공공 데이터를 분석하여 사회 문제를 해결하고, 
+            정책 수립과 행정 서비스 개선에 기여하는 
+            데이터 전문가가 되는 것이 저의 꿈입니다.</p>
+            <br>
+            <h1>지속적으로 성장하는 삶</h1>
+            <h2>배움과 도전을 멈추지 않는 미래</h2>
+            <img src="목표.jpg">
+            <p>한 가지 직업에 머무르기보다 새로운 지식과 기술을 꾸준히 배우며,
+            변화하는 사회 속에서 유연하게 성장하는 사람이 되고 싶습니다.</p>
+        </article>
+    </div>
+    <div id="main-footer">
+        <footer class="container">
+            <div>©2025 Yoonseo Lim. All rights reserved.</div>
+        </footer>
+    </div>
+</body>
+</html>

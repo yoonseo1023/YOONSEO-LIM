@@ -1,0 +1,296 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML5 with Hanbit</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no">
+    <!-- 초기화 -->
+    <style>
+       *{
+        margin: 0;
+        padding: 0;
+        font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+       }
+       a {text-decoration: none;}
+       img {border: 0;}
+       li {list-style: none;}
+       body {background-color: #f3f0fa;}
+
+    </style>
+    
+    <!-- 공통 -->
+    <style>
+        .container{
+            margin-left: auto;
+            margin-right: auto;
+            padding-left: 10px;
+            padding-right: 10px;
+
+        }
+
+    </style>
+    <!-- 헤더 -->
+    <style>
+        #main-header {
+            padding: 10px 5px;
+        }
+
+        #main-header h1 {
+            font-size: 20px;
+            font-weight: bold;
+            line-height: 27px;
+            color: rgb(2, 2, 2);
+        }
+
+        #main-header ul {
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        #main-header li {
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+
+        #main-header li a {
+            color: #070707;
+        }
+
+        #main-header li:active a {
+            font-weight: 500;
+        }
+
+        #main-header label {
+            text-align: center;
+            float: right;
+            width: 40px;
+            height: 27px;
+            line-height: 27px;
+            color: #222;
+            border: 1px solid #222;
+            border-radius: 5px;
+
+        }
+
+        #checkbox {
+            display: none;
+        }
+
+        #checkbox + nav {
+            display: block;
+        }
+
+        #checkbox:checked + nav {
+            display: none;
+        }
+    </style>
+    <!-- 본문과 푸터 -->
+    <style>
+
+        #main-content {
+            background: pink; 
+            padding: 40px 15px 30px;
+        }
+
+        #main-content h1 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: white;
+            font-weight: 500;
+        }
+
+        #main-content p {
+            color: #222;
+            text-align: center;
+            color: white; 
+
+        }
+
+        #sub-content {
+        padding-top: 30px;
+    
+       }
+
+       #sub-content h1 {
+       text-align: center;
+       color: black;
+}
+
+       #sub-content h2 {
+       text-align: center;
+       color: black;
+       font-size: 17px;
+}
+       #sub-content p {
+       color: black;
+       text-align: center;
+}
+
+       #sub-content img {
+       width: 200px;
+       display: block;
+       margin: 10px auto;
+}
+       #main-footer {
+       padding-top: 40px;
+}
+       footer {
+       background: black;
+       color: white;
+       font-size: 12px;
+       text-align: center;
+       line-height: 40px;
+       }
+
+     
+</style>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <button id="playBGM">BGM 켜기</button>
+    <audio id="bgm" loop>
+        <source src="Louis Adrien - Pastries and Pirouettes.mp3" type="audio/mpeg">
+        
+    </audio>
+
+    <div id="main-header">
+        <header class="container">
+            <div>
+                <label for="checkbox">▼</label>
+                <h1>Yoonseo</h1>
+            </div>
+            <input id="checkbox" checked="checked" type="checkbox">
+            <nav>
+                <ul>
+                    <li class="active"><a href="index.html">Home</a></li>
+                    <li><a href="1.html">Profile</a></li>
+                    <li><a href="2.html">Hobby</a></li>
+                    <li><a href="3.html">School</a></li>
+                    <li><a href="4.html">Goal</a></li>
+                    <li><a href="5.html">Dream</a></li>
+                </ul>
+            </nav>
+        </header>
+    </div>
+    <div id="main-content">
+        <article class="container">
+            <h1>Home</h1>
+            <p>이 페이지는 자유전공학부 1학년 임윤서의 자기소개 웹페이지입니다. </p>
+        </article>
+    </div>
+    <div id="sub-content">
+        <article class="container">
+            <h1>윤서의 자기소개 페이지</h1>
+            <h2>자유전공학부 1학년/ INTP</h2>
+            <img src="나.jpg">
+            <p>현재 자유전공학부에 재학 중이며, 공공빅데이터학부 진학을 희망하고 있습니다.</p>
+            <br>
+            <h1>농구를 보는 것을 좋아하며</h1>
+            <h2>전술과 흐름을 분석하는 과정이 재미있습니다</h2>
+            <img src="고양소노.png">
+            <p>자세한 이야기는 Profile / Hobby 페이지에서 확인할 수 있습니다</p>
+        </article>
+    </div>
+    
+    <div data-role="slider" data-width="300" data-height="200">
+    <div class="container">
+        <div class="item">
+            <img src="축제.jpg" width="300" height="200">
+        </div>
+        <div class="item">
+            <img src="농구2.jpg" width="300" height="200">
+        </div>
+        <div class="item">
+            <img src="헬키.jpg" width="300" height="200">
+        </div>
+    </div>
+</div>
+
+<button id="left-button">◀</button>
+<button id="right-button">▶</button>
+
+    <div id="main-footer">
+        <footer class="container">
+            <div>©2025 Yoonseo Lim. All rights reserved.</div>
+        </footer>
+    </div>
+
+  
+    <script>
+$(document).ready(function(){
+
+    
+    $("#sub-content").hide().fadeIn(1500);
+
+    
+
+    
+    $("#playBGM").click(function(){
+        var audio = $("#bgm")[0];
+        audio.volume = 0.5;
+        audio.play();
+        $(this).hide();
+    });
+
+    
+
+    
+    var slider = $('[data-role="slider"]');
+
+    
+    var width  = slider.data('width');
+    var height = slider.data('height');
+    var count  = slider.find('.item').length;
+
+    
+    slider.css({
+        position: 'relative',
+        overflow: 'hidden',
+        width: width,
+        height: height,
+        margin: '20px auto'
+    });
+
+    
+    slider.find('.container').css({
+        position: 'absolute',
+        width: width * count,
+        height: height,
+        left: 0,
+        top: 0
+    });
+
+    
+    slider.find('.item').css({
+        float: 'left',
+        width: width,
+        height: height
+    });
+
+    
+    var current = 0;
+
+    
+    $('#left-button').click(function(){
+        if(current > 0){
+            current--;
+            slider.find('.container').animate({
+                left: -width * current
+            }, 500);
+        }
+    });
+
+    
+    $('#right-button').click(function(){
+        if(current < count - 1){
+            current++;
+            slider.find('.container').animate({
+                left: -width * current
+            }, 500);
+        }
+    });
+
+});
+</script>
+
+</body>
+</html>
